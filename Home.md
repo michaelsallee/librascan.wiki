@@ -2,14 +2,14 @@
 
 ## Table of Contents
 
-- 1. Introduction
+1. Introduction
   - 1.1 Overview
   - 1.2 Objectives and Benefits
   - 1.3 Intended Audience
-- 2. System Requirements
+2. System Requirements
   - 2.1 Hardware and Software Prerequisites
   - 2.2 Hosting and Deployment
-- 3. Installation and Setup
+3. Installation and Setup
   - 3.1 Cloning the Repository
   - 3.2 Creating and Activating a Virtual Environment
   - 3.3 Installing Dependencies
@@ -17,14 +17,14 @@
   - 3.5 Creating a Superuser
   - 3.6 Running the Development Server
   - 3.7 Docker Deployment (Recommended for Production)
-- 4. User Roles and Access Control
+4. User Roles and Access Control
   - 4.1 Role Types and Permissions
   - 4.2 Assigning Roles
-- 5. User Interface Overview
+5. User Interface Overview
   - 5.1 Admin Portal
   - 5.2 Main Dashboard
   - 5.3 Navigation and Styling
-- 6. Workflow Guide
+6. Workflow Guide
   - 6.1 Document Upload
   - 6.2 Image Preprocessing
   - 6.3 Text Recognition and Confidence Scoring
@@ -32,18 +32,18 @@
   - 6.5 Document Assembly
   - 6.6 Metadata Extraction
   - 6.7 Publishing to Digital Systems
-- 7. Advanced Features
+7. Advanced Features
   - 7.1 Error Flagging and Confidence Indicators
   - 7.2 Metadata Management
   - 7.3 Integration with External Systems (e.g., Omeka)
-- 8. Troubleshooting and Support
+8. Troubleshooting and Support
   - 8.1 Common Issues
   - 8.2 Error Messages and Resolutions
   - 8.3 Contacting Support
-- 9. Security and Best Practices
+9. Security and Best Practices
   - 9.1 Data Privacy and Encryption
   - 9.2 Backup and Maintenance
-- 10. Appendices
+10. Appendices
   - 10.1 Glossary
   - 10.2 External Dependencies
   - 10.3 Sample Workflow Example
